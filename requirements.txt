@@ -1,0 +1,17 @@
+# Bridge Streamlit app and document tools
+streamlit==1.67.0
+openai==3.52.0
+python-dotenv==1.2.4
+
+# LangChain agent and OpenAI chat-model integration
+langchain==1.5.0
+langchain-core==1.8.1
+langchain-openai==1.8.0
+
+# Tool schemas and data processing
+pydantic==2.14.3
+pandas==3.1.1
+textstat==0.7.13
+
+# PDF text extraction
+pypdf==7.1.0

@@ -1,0 +1,24 @@
+#Python
+_pycache/
+*.pyc
+.env
+
+#Virtual Environment
+.venv/
+
+
+Documentation/
+#Streamlit
+.streamlit/secrets.toml
+.streamlit/
+
+#PyCharm
+.idea/
+
+!images/bridge_icon.svg
+!images/the_document_decoder.svg
+
+!data/audience_profiles.csv
+!data/caveats.csv
+!data/glossary.csv
+
